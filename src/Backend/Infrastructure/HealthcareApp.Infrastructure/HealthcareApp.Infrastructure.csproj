@@ -1,5 +1,4 @@
-﻿﻿ 
-<Project Sdk="Microsoft.NET.Sdk">
+﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <TargetFramework>net9.0</TargetFramework>
@@ -18,7 +17,8 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\..\Domain\HealthcareApp.Domain\HealthcareApp.Domain.csproj" />
+    <ProjectReference Include="..\..\Domain\HealthcareApp.Domain\HealthcareApp.Domain.csproj" />
     <ProjectReference Include="..\..\Application\HealthcareApp.Application\HealthcareApp.Application.csproj" />
   </ItemGroup>
 
+</Project>

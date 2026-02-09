@@ -1,4 +1,28 @@
-﻿# Getting Started Guide - Healthcare Application
+﻿﻿# Getting Started Guide - Healthcare Application
+
+## 🚀 QUICK START - RUN BACKEND IMMEDIATELY (Choose One Option)
+
+### **Option 1: Visual Studio / Rider IDE (EASIEST)**
+1. Open `HealthcareApp.sln` in Visual Studio 2022 or Rider
+2. Right-click `HealthcareApp.API` → Set as Startup Project
+3. Press `F5` to run
+4. API opens at `http://localhost:5000` (Swagger at `/swagger`)
+
+### **Option 2: Command Line**
+```bash
+cd F:\projects\RIDER-C#-NET-Projects\src\Backend\Presentation\HealthcareApp.API
+dotnet run
+```
+API runs on `http://localhost:5000`
+
+### **Option 3: Run Batch Script (Windows)**
+```bash
+F:\projects\RIDER-C#-NET-Projects\RUN-BACKEND.bat
+```
+
+✅ **That's it!** The API is running with an in-memory database.
+
+---
 
 ## Prerequisites Installation
 
